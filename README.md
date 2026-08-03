@@ -1,24 +1,24 @@
-# ðŸ§  ALYSON | Arquiteto Fullstack & IA
+# 🧠 ALYSON | Arquiteto Fullstack & IA
 
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=250&section=header&text=Bem-vindo%20ao%20meu%20Arsenal&fontSize=60&fontColor=ffffff" />
 </div>
 
-> *"Eu nÃ£o crio sistemas. Eu construo impÃ©rios digitais."*
+> *"Eu não crio sistemas. Eu construo impérios digitais."*
 
-## ðŸŽ¬ Sobre Mim
-Desenvolvedor apaixonado por criar produtos digitais completos, automatizar processos e integrar InteligÃªncia Artificial ao dia a dia. Especialista em construir soluÃ§Ãµes robustas, desde CRMs atÃ© agentes conversacionais autÃ´nomos.
+## 🎬 Sobre Mim
+Desenvolvedor apaixonado por criar produtos digitais completos, automatizar processos e integrar Inteligência Artificial ao dia a dia. Especialista em construir soluções robustas, desde CRMs até agentes conversacionais autônomos.
 
-- ðŸš€ Foco atual: AutomaÃ§Ãµes com Python & SoluÃ§Ãµes em IA (LLMs)
-- ðŸ’» Tech Stack Principal: Python, PHP, Fullstack, Bancos de Dados Relacionais e NoSQL
-- ðŸŒ PortfÃ³lio de Alta Performance.
+- 🚀 Foco atual: Automações com Python & Soluções em IA (LLMs)
+- 💻 Tech Stack Principal: Python, PHP, Fullstack, Bancos de Dados Relacionais e NoSQL
+- 🌍 Portfólio de Alta Performance.
 
-## ðŸ›  Minhas Ferramentas
+## 🛠 Minhas Ferramentas
 <div align="center">
   <img src="https://skillicons.dev/icons?i=python,php,react,nodejs,js,html,css,mysql,postgres,docker,git,github" />
 </div>
 
-## ðŸ“ˆ Status do GitHub
+## 📈 Status do GitHub
 <div align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=Alysontrx&show_icons=true&theme=radium&hide_border=true" width="400" />
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=Alysontrx&theme=radium&hide_border=true" width="400" />
@@ -30,5 +30,5 @@ Desenvolvedor apaixonado por criar produtos digitais completos, automatizar proc
 
 ---
 <div align="center">
-  <p>Status: Construindo o prÃ³ximo ecossistema de elite.</p>
+  <p>Status: Construindo o próximo ecossistema de elite.</p>
 </div>
